@@ -8,9 +8,10 @@ class Program
         int opcion;
 
         do
-        {Console.WriteLine("FIX EMAIL");
+        {Console.WriteLine(" EMAI INVAIDOL");
             Console.WriteLine("\n1. Crear\n2. Listar\n3. Actualizar\n4. Eliminar\n0. Salir");
-            opcion = int.Parse(Console.ReadLine());
+            opcion = int.P
+            arse(Console.ReadLine());
 
             switch (opcion)
             {
