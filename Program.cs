@@ -9,7 +9,7 @@ class Program
 
         do
         {
-            Console.WriteLine("DASHBOARD ACTIVADO");
+            Console.WriteLine("DASHBOARD ");
             Console.WriteLine("\n1. Crear\n2. Listar\n3. Actualizar\n4. Eliminar\n0. Salir");
             opcion = int.Parse(Console.ReadLine());
 
